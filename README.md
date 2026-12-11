@@ -48,7 +48,7 @@ Photo-Slideshow-Album/
 
 ## 👨‍💻 Author
 
-**Najmul Hasan**
+**Najmul Hasan Naim**
 
 GitHub: [NI-6779](https://github.com/NI-6779)
 
